@@ -1,0 +1,18 @@
+flask
+pdfplumber
+python-docx
+python-pptx
+pytesseract
+Pillow
+fpdf
+google-generativeai
+reportlab
+
+# Object detection (YOLOv8)
+ultralytics
+torch
+deep-translator
+python-dotenv
+langdetect
+huggingface-hub
+edge-tts
